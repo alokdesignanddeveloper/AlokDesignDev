@@ -410,6 +410,49 @@ body {
   margin: 0;
 }
 
+             
+
+    /* Image Fullscreen Lightbox Start */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 90vh;
+            object-fit: contain;
+            cursor: zoom-out;
+        }
+
+        .lightbox .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 45px;
+            cursor: pointer;
+        }
+
+        .imgControl img {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .imgControl img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Image Fullscreen Lightbox End*/
+
     </Style>
 
 </head>
@@ -648,7 +691,124 @@ document.addEventListener("click", () => {
 
 
    
-    <!-- End_Lottie_section     -->        
+    <!-- End_Lottie_section     --> 
+
+
+ <!-- start Grid Logos Section -->
+
+    <section class="pl-[6%] pr-[6%] mt-4 mb-8">
+        <h1 class="font-bold text-slate-500 text-3xl text-center bg-[#0E273C] p-4">Here is Logo Portfolio Work's Expamples </h1>
+    </section>
+
+    
+
+    <section class="w-vw h-auto pl-[6%] pr-[6%] pb-5">
+
+        <div class="grid grid-cols-12">
+
+            <!-- Fullscreen Lightbox (One dile hobe) Start -->
+
+                <div class="lightbox imgControl col-span-3 m-auto" id="lightbox"> 
+                    
+                    <span class="close" id="close">&times;</span>
+
+                    <img id="lightbox-img" src="./Project_1st_elements/Highlands-Bathrooms_2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+
+            <!-- Fullscreen Lightbox (One dile hobe) End-->
+
+            <!-- Image Ta Duplicate Start -->
+
+                <div class="imgControl col-span-3 m-auto"> 
+                    <img src="./Project_1st_elements/Highlands-Bathrooms_2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+
+                <!-- Image Ta Duplicate End -->    
+
+                
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Advanced Rave Technologies Logo Design-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Boynton Beach Online Chamber (BBOC)-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/burger-shop_V.2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Cheri_Dous_Logo_2-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/coconut-drink.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Color 5-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/CuddlyFish-Mascot-Logo-Design_4.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/De-Battista_2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Direct-primary-care-clinic-in-the-Midwest.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Dorado-beach-backgammon-club.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Exclusive-Logo-Design-&-Premium-Animation_2.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Field Service.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Fortress Game Logo Design Contest-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Greener-Roots-Wellness.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Hike House.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Innovative Logo Redesign with Updated Graphics-01.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/InternetProvidersInMyArea.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Iron-Faith-Racing Logo v2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Klear Kratom.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/LEARN THE FACE 2.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/logo for cannabis store-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Logo icon for company-01.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Mail-Boost-Logo-Design.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Miami-Pizza-Logo-Contest_1.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Minimalist-Logo-Design-for-App.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Modern-Courier-Logo-Redesign.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Modern-Gold-&-Black-Lion-Logo.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Modern-Logo-for-Transport-Company.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Momentum-Court-Reporting-Academy-(MCRA).png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Montrepas_Grower_Champagne.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/mug-mockup-design.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/No_Dam.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Opsforce.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Revival-Room.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Roam_5.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Vantage-Logo.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Vital-Roots_8.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Walker-Racing_3.jpg" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                <div class="imgControl col-span-3 m-auto"> <img src="./Project_1st_elements/Xpecton_Main.png" alt="Business_Cards_Game_Cards_Forms_Buttons_Creation"> </div>
+                
+
+        </div>
+
+    </section>
+
+
+    <script>
+                
+        const images = document.querySelectorAll('.imgControl img');
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeBtn = document.getElementById('close');
+
+        // Open image
+        images.forEach(image => {
+            image.addEventListener('click', () => {
+                lightbox.style.display = 'flex';
+                lightboxImg.src = image.src;
+            });
+        });
+
+        // Close button
+        closeBtn.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        // Click outside image to close
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.style.display = 'none';
+            }
+        });
+
+        // Press Escape to close
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                lightbox.style.display = 'none';
+            }
+        });
+
+    </script>
+
+    <!-- End Grid Logos Section -->
+                        
 
     <!-- start_Hero_section     -->
 
